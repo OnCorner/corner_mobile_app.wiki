@@ -2,7 +2,7 @@
 
 First you must `chmod`
 ```
-$ sudo chmod 777 bash/*
+$ sudo chmod 777 bash/component.sh // /*
 ```
 
 ```
